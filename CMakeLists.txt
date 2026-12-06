@@ -15,4 +15,7 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(Catch2)
 
+add_executable(dijkstra_test tests/dijkstra_test.cpp)
 add_executable(main main.cpp)
+
+target_link_libraries(dijkstra_test PRIVATE Catch2::Catch2WithMain)
