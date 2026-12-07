@@ -6,7 +6,7 @@
 #include "../src/graph.hpp"
 
 TEST_CASE("benchmarking dijkstra") {
-    for (int nodeCount : {100, 200, 500, 1000, 2000, 5000, 10000}) {
+    for (int nodeCount : {100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000}) {
         Graph graph;
         for (int node = 0; node < nodeCount - 1; ++node) {
             graph.addEdge(std::to_string(node), std::to_string(node + 1), 1);
